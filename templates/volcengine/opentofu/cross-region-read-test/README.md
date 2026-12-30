@@ -4,4 +4,4 @@
 
 - Stack 默认创建在 `cn-beijing`。
 - Provider 通过 `region` 和 `cloud_control_endpoint` 指向 `cn-shanghai`。
-- 模板只读取一个已有 VPC，不创建、修改或删除任何云资源。
+- 模板只列出目标地域的 VPC，不创建、修改或删除任何云资源。

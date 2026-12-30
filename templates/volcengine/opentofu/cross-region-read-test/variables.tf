@@ -9,9 +9,3 @@ variable "cloud_control_endpoint" {
   type        = string
   default     = "cloudcontrol.cn-shanghai.volcengineapi.com"
 }
-
-variable "vpc_id" {
-  description = "需要只读验证的现有 VPC ID。"
-  type        = string
-  default     = "vpc-3v9xwbtu7jk001w7k9401jqdn"
-}
